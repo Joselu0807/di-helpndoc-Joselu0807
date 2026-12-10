@@ -26,5 +26,9 @@ Cómo moverte por la pantalla principal
 
 &#51;. Utiliza los controles de navegación para volver a la vista inicial cuando termines una operación.
 
+&nbsp;
+
+![Image](<lib/principal.png>)
+
 ***
 _Creado con el Personal Edition de HelpNDoc: [Generador de eBooks Kindle con todas las funciones](<https://www.helpndoc.com/es/descubrir-funciones/crear-ebooks-para-amazon-kindle/>)_

@@ -20,5 +20,9 @@ Pasos para registrar un nuevo socio
 
 &#54;. Verifica en pantalla el mensaje de confirmación que indica que el alta se ha realizado con éxito.
 
+&nbsp;
+
+![Image](<lib/alta\_socios.png>)
+
 ***
 _Creado con el Personal Edition de HelpNDoc: [Optimice la creación de archivos de ayuda de su CHM con HelpNDoc](<https://www.helpndoc.com/es/descubrir-funciones/crear-archivos-chm-de-ayuda/>)_

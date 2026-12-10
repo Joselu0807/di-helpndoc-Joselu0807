@@ -20,5 +20,9 @@ Recomendaciones iniciales
 
 \- Si tienes dudas sobre una pantalla concreta, consulta los subtemas dentro de Uso de la aplicación en el menú de la izquierda.
 
+&nbsp;
+
+![Image](<lib/confirmacion\_desplegable.png>)
+
 ***
 _Creado con el Personal Edition de HelpNDoc: [Generador de documentación con todas las funciones](<https://www.helpndoc.com/es/>)_
