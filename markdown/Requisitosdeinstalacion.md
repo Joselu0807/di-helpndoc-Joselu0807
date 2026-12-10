@@ -32,5 +32,9 @@ Pasos para instalar el programa
 
 &#54;. Espera a que termine la barra de progreso y pulsa Finalizar para iniciar GymFit Manager.
 
+&nbsp;
+
+[Continuar a primeros pasos](<Primerospasos.md>)
+
 ***
 _Creado con el Personal Edition de HelpNDoc: [Convertir documentos de Word en libros electrónicos es muy fácil con HelpNDoc](<https://www.helpndoc.com/es/guias-paso-a-paso/c%C3%B3mo-convertir-un-archivo-docx-de-word-en-un-ebook-epub-o-kindle/>)_

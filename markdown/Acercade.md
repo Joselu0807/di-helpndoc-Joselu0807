@@ -4,7 +4,7 @@ Información del programa
 
 &nbsp;
 
-\- Aplicación: GymFit Manager
+\- Aplicación:GymFit Manager
 
 \- Versión: 1.0
 

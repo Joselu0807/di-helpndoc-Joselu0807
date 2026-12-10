@@ -1,6 +1,6 @@
 # Pantalla principal
 
-La pantalla principal es la ventana de inicio que aparece nada más abrir GymFit Manager. Desde ella puedes acceder a todas las opciones disponibles.
+La pantalla principal es la ventana de inicio que aparece nada más abrir GymFit Manager (v1.0). Desde ella puedes acceder a todas las opciones disponibles.
 
 &nbsp;
 
@@ -8,7 +8,7 @@ Elementos principales de la ventana
 
 &nbsp;
 
-\- Barra de navegación o menú superior: contiene los accesos directos para abrir el formulario de alta de socios y consultar la información del gimnasio.
+\- Barra de navegación o menú superior: contiene los accesos directos para abrir el formulario de[ alta de socios](<Altadesocios.md>) y consultar la información del gimnasio.
 
 \- Panel central: muestra la vista general de gestión de socios y actividades de GymFit.
 

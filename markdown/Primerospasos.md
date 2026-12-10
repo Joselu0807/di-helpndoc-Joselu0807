@@ -4,9 +4,9 @@ Cómo abrir la aplicación por primera vez
 
 &nbsp;
 
-&#49;. Haz doble clic sobre el icono de GymFit Manager en el Escritorio (o búscalo en el menú Inicio de Windows).
+&#49;. Haz doble clic sobre el icono de GymFit Manager (v1.0) en el Escritorio (o búscalo en el menú Inicio de Windows).
 
-&#50;. Espera unos segundos hasta que se cargue la ventana principal de la aplicación.
+&#50;. Espera unos segundos hasta que se cargue la [ventana principal](<Pantallaprincipal.md>) de la aplicación.
 
 &#51;. Una vez dentro, utiliza los botones de la barra de navegación para consultar el listado de socios o registrar un cliente nuevo.
 

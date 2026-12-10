@@ -24,5 +24,9 @@ Pasos para registrar un nuevo socio
 
 ![Image](<lib/alta\_socios.png>)
 
+&nbsp;
+
+Si necesitas [ayuda](<Preguntasfrecuentes.md>)
+
 ***
 _Creado con el Personal Edition de HelpNDoc: [Optimice la creación de archivos de ayuda de su CHM con HelpNDoc](<https://www.helpndoc.com/es/descubrir-funciones/crear-archivos-chm-de-ayuda/>)_
