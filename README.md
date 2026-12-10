@@ -1,0 +1,1 @@
+# Manual de ayuda de GymFit Manager
