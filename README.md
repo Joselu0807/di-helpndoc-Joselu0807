@@ -1,41 +1,41 @@
 # Manual de ayuda de GymFit Manager
-En este repositorio he subido el manual de usuario que he hecho con **HelpNDoc** para **GymFit Manager** (versión 1.0) en la asignatura de Desarrollo de Interfaces (2.º DAM). Mi idea ha sido preparar una guía clara para que cualquiera que abra la aplicación por primera vez se aclare sin problemas, y dejarla exportada en varios formatos.
+**Alumno/a:** José Luis Martín Blanco  
+**Usuario de GitHub:** Joselu0807  
+**Módulo:** Desarrollo de Interfaces · 2.º DAM
 
-## Dónde puedes verlo
+## Enlaces de la entrega
 
-* **Online (GitHub Pages):** [Abrir mi manual de GymFit Manager](https://joselu0807.github.io/di-helpndoc-Joselu0807/)
-* **En PDF:** [entrega/manual.pdf](entrega/manual.pdf)
-* **En Markdown:** [markdown/](markdown/)
-* **Proyecto original de HelpNDoc:** [ayuda/Ayuda_Joselu0807.hnd](ayuda/Ayuda_Joselu0807.hnd)
+| Entregable | Enlace |
+|---|---|
+| Ayuda web (GitHub Pages) | https://joselu0807.github.io/di-helpndoc-Joselu0807/ |
+| Manual en PDF | [entrega/manual.pdf](entrega/manual.pdf) |
+| Manual en Markdown | [markdown/](markdown/) |
+| Proyecto HelpNDoc | [ayuda/Ayuda_Joselu0807.hnd](ayuda/Ayuda_Joselu0807.hnd) |
 
-## Cómo lo he organizado
+## Mi aplicación
 
-He dividido la ayuda en **8 temas** pensados para seguirse paso a paso: Introducción, Requisitos de instalación, Primeros pasos, Uso de la aplicación, Pantalla principal, Alta de socios, Preguntas frecuentes y Acerca de.
+En este repositorio presento el manual de usuario que he hecho con HelpNDoc para **GymFit Manager** (versión 1.0), una aplicación JavaFX pensada para gestionar el día a día de un gimnasio y el alta de socios. Lo he redactado paso a paso para que cualquier persona que abra la aplicación por primera vez se aclare fácilmente.
 
-Para que me resulte más cómodo mantenerlo y sea fácil moverse por él, le he añadido:
+![Pantalla principal](capturas/principal.png)
 
-* **Dos variables de biblioteca:** `NombreApp` (*GymFit Manager*) y `Version` (*1.0*), así si cambio algún dato no tengo que editarlo tema por tema.
-* **5 enlaces internos** para saltar directamente entre apartados relacionados.
-* **8 palabras clave** en el índice de búsqueda para localizar cada tema rápido.
+## Estructura del manual
 
-## Qué he guardado en cada carpeta
+| Tema | Help ID |
+|---|---|
+| Introducción | Introduccion |
+| Requisitos de instalación | Requisitosdeinstalacion |
+| Primeros pasos | Primerospasos |
+| Uso de la aplicación | Usodelaaplicacion |
+| └ Pantalla principal | Pantallaprincipal |
+| └ Alta de socios | Altadesocios |
+| Preguntas frecuentes | Preguntasfrecuentes |
+| Acerca de | Acercade |
 
-* `ayuda/`: guardo el proyecto fuente de HelpNDoc (`Ayuda_Joselu0807.hnd`).
-* `capturas/`: las capturas de pantalla propias que saqué de la aplicación para usarlas en la ayuda y aquí en el README.
-* `docs/`: la versión HTML que tengo publicada en GitHub Pages (le añadí `index.html` y `.nojekyll` para que abra bien y cargue el menú lateral).
-* `entrega/`: el manual que exporté en PDF (`manual.pdf`).
-* `markdown/`: la exportación en Markdown que he ido actualizando conforme avanzaba con los temas.
-* `README.md`: esta presentación.
+## Elementos de la biblioteca
 
-## Capturas
+- **Imágenes:** `principal.png`, `alta_socios.png`, `confirmacion_desplegable.png`
+- **Variables:** `NombreApp` = GymFit Manager, `Version` = 1.0
 
-Aquí dejo las capturas que he incluido en la documentación:
+## Uso de IA
 
-**Pantalla principal**
-![Pantalla principal de GymFit Manager](capturas/principal.png)
-
-**Alta de socios**
-![Formulario de alta de socios](capturas/alta_socios.png)
-
-**Confirmación y desplegable**
-![Confirmación y desplegable de la aplicación](capturas/confirmacion_desplegable.png)
+He utilizado IA para resolver dudas puntuales y guiarme durante la práctica: cómo organizar y exportar los distintos formatos en HelpNDoc, los comandos de Git, la configuración de GitHub Pages y el formato de Markdown para el README. El texto del manual y las capturas de la aplicación son míos.
